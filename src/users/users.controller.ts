@@ -7,11 +7,11 @@ export class UsersController {
 
   @Get()
   async getAllUsers() {
-    return this.usersService.searchAndfindAll();
+    return this.usersService.searchAndFindAll();
   }
 
   @Get(':id')
-  async getUserById(@Param('id', ParseIntPipe) id: string) {
+  async getUserById(@Param('id') id: string) {
     return this.usersService.findOne(id);
   }
 }

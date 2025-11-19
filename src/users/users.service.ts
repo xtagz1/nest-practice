@@ -5,7 +5,7 @@ import { PrismaService } from '../prisma/prisma.service';
 export class UsersService {
   constructor(private prisma: PrismaService) {}
 
-  async searchAndfindAll() {
+  async searchAndFindAll() {
     return this.prisma.user.findMany();
   }
 
